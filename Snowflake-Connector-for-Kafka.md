@@ -14,7 +14,7 @@ To deploy the connector JAR to MyGet:
 ```
 mvn deploy:deploy-file -DgroupId=snowflake -DartifactId=snowflake-kafka-connector -Dversion=<version> -Dpackaging=jar -Dfile=target/snowflake-kafka-connector-0.4.0.jar -DrepositoryId=MyGet -Durl=https://www.myget.org/F/snagajob/auth/<token>/maven
 ```
-Where <version> is the artifact version you want to deploy (see history below), and <token> is a MyGet token that has access to our Snagajob feed on MyGet.
+Where `<version>` is the artifact version you want to deploy (see history below), and `<token>` is a MyGet token that has access to our Snagajob feed on MyGet.
 
 Snowflake's documentation on the usage of this connector can be found [here](https://docs.snowflake.net/manuals/user-guide/kafka-connector.html).
 
@@ -23,4 +23,4 @@ Description of builds of this repository that have been deployed to MyGet.
 
 | Version | Description |
 |---------|-------------|
-| 0.4.0.1 | Removed constraint that Snowflake table must only have 2 columns. ([PR](https://github.com/snowflakedb/snowflake-kafka-connector/pull/34)) |
+| [0.4.0.1](https://www.myget.org/F/snagajob/maven/snowflake/snowflake-kafka-connector/0.4.0.1/snowflake-kafka-connector-0.4.0.1.jar) | Removed constraint that Snowflake table must only have 2 columns. ([PR](https://github.com/snowflakedb/snowflake-kafka-connector/pull/34)) |
