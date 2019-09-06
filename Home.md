@@ -1,10 +1,23 @@
 This is a fork of the official [Snowflake Connector for Kafka](https://github.com/snowflakedb/snowflake-kafka-connector). Use this repository to submit pull requests for the official connector, and possibly build & deploy a custom connector while waiting for unreleased bug fixes and features that we may need.
 
+To track the remote repository:
+```
+git remote add snowflake git@github.com:snowflakedb/snowflake-kafka-connector.git
+```
+
+To refresh the `master` branch of this fork with updates from the remote repository:
+```
+git fetch snowflake
+git checkout master
+git merge snowflake/master
+git push origin master
+```
+
 To build this project you will need to install:
 - [JDK 8](https://www.oracle.com/java/technologies/jdk8-downloads.html)
 - [Maven](https://maven.apache.org)
 
-At this moment, there is no automated build for this repository. To build it:
+To build the connector JAR:
 ```
 mvn clean package -DskipTests
 ```
