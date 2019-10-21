@@ -25,7 +25,7 @@ Unfortunately, you'll have to skip the unit tests because the original authors d
 
 To deploy the connector JAR to MyGet:
 ```
-mvn deploy:deploy-file -DgroupId=snowflake -DartifactId=snowflake-kafka-connector -Dversion=<version> -Dpackaging=jar -Dfile=target/snowflake-kafka-connector-0.4.0.jar -DrepositoryId=MyGet -Durl=https://www.myget.org/F/snagajob/auth/<token>/maven
+mvn deploy:deploy-file -DgroupId=snowflake -DartifactId=snowflake-kafka-connector -Dversion=<version> -Dpackaging=jar -Dfile=target/snowflake-kafka-connector-0.4.0.jar -Durl=https://www.myget.org/F/snagajob/auth/<token>/maven
 ```
 Where `<version>` is the artifact version you want to deploy (see history below), and `<token>` is a MyGet token that has access to our Snagajob feed on MyGet.
 
