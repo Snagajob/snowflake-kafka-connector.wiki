@@ -34,6 +34,6 @@ Snowflake's documentation on the usage of this connector can be found [here](htt
 ## Build History
 Description of builds of this repository that have been deployed to MyGet.
 
-| Version | Description |
-|---------|-------------|
-| [0.4.0.1](https://www.myget.org/F/snagajob/maven/snowflake/snowflake-kafka-connector/0.4.0.1/snowflake-kafka-connector-0.4.0.1.jar) | Removed constraint that Snowflake table must only have 2 columns. ([PR](https://github.com/snowflakedb/snowflake-kafka-connector/pull/34)) |
+| Version | Description | Notes |
+|---------|-------------|-------|
+| [0.4.0.1](https://www.myget.org/F/snagajob/maven/snowflake/snowflake-kafka-connector/0.4.0.1/snowflake-kafka-connector-0.4.0.1.jar) | Removed constraint that Snowflake table must only have 2 columns. ([PR](https://github.com/snowflakedb/snowflake-kafka-connector/pull/34)) | Snowflake did not merge this PR, but incorporated the ideas behind it into the 0.5.1 release of the connector. |
